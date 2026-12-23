@@ -1,16 +1,12 @@
 export const CONFERENCE_NAME = "International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence";
-export const CONFERENCE_SHORT_NAME = "ROCV-AI 2026";
-export const CONFERENCE_DATE = "May 15-16, 2026";
+export const CONFERENCE_SHORT_NAME = "ROCV-AI 2027";
+export const CONFERENCE_DATE = "Jan 6-7, 2027";
 export const CONFERENCE_VENUE = "KLEF Bowrampet Campus, Hyderabad, India";
 export const CONFERENCE_EMAIL = "dr.kirankumar@klh.edu.in";
 
 export const IMPORTANT_DATES = [
-  { date: "March 25, 2026", description: "Last Date for Paper Submission" },
-  { date: "April 25, 2026", description: "Notification of Acceptance" },
-  { date: "May 01, 2026", description: "Submission of Camera-Ready Paper" },
-  { date: "May 01, 2026", description: "Conference Registration" },
-  { date: "May 15-16, 2026", description: "Conference Dates" },
-  { date: "May 17, 2026", description: "Local Visit to Hyderabad" },
+  { date: "Jan 3, 2027", description: "Last Date for Paper Submission" },
+  { date: "Jan 6-7, 2027", description: "Conference Dates" },
 ];
 
 export const TRACKS = [
@@ -51,32 +47,6 @@ export const TRACKS = [
       { name: "Low-power and high-performance FPGA designs" },
       { name: "FPGA for real-time embedded systems" },
       { name: "Hardware–software co-design" },
-    ],
-  },
-  {
-    name: "Cryptography",
-    topics: [
-      { name: "Symmetric and asymmetric cryptographic algorithms" },
-      { name: "Lightweight cryptography for IoT" },
-      { name: "Post-quantum cryptography" },
-      { name: "Cryptographic protocols and key management" },
-      { name: "Hardware implementation of cryptographic algorithms" },
-      { name: "Secure authentication and authorization techniques" },
-      { name: "Blockchain and distributed ledger technologies" },
-      { name: "Cryptanalysis and cryptographic attacks" },
-    ],
-  },
-  {
-    name: "Hardware Security",
-    topics: [
-      { name: "Physical Unclonable Functions (PUFs)" },
-      { name: "Hardware Trojans and countermeasures" },
-      { name: "Side-channel attack analysis and protection" },
-      { name: "Secure IC and SoC design" },
-      { name: "Trustworthy hardware architectures" },
-      { name: "Secure boot and firmware protection" },
-      { name: "Hardware authentication techniques" },
-      { name: "Supply chain security for hardware" },
     ],
   },
   {
@@ -125,28 +95,53 @@ export const COMMITTEES = {
     { name: "Dr. A. Kiran Kumar", affiliation: "KLEF, Bowrampet Campus, Hyderabad" },
   ],
   coConvener: [
-    { name: "Dr. Nimmala Arun", affiliation: "KLEF, Bowrampet Campus, Hyderabad" },
+    { name: "Mr. Dayarnab Baidya", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
   ],
   coordinators: [
-    { name: "Dr. Kota Surendra", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
-    { name: "Mr Satya Prasad Gaddamedi", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Vinnakota Venu Balaji", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Ankita Dixit", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
   ],
   steeringCommittee: [
     { name: "Dr. A. Prabahakara Rao", affiliation: "Professor, KLH Bowrampet Campus" },
-    { name: "Dr. B. Sai Prasad", affiliation: "Professor, KLH Bowrampet Campus" },
     { name: "Dr. Kalyan S Kasturi", affiliation: "Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Vuddagiri Ravi Kumar", affiliation: "Associate Professor, KLH Bowrampet Campus" },
+    { name: "Dr. J. Lakshmi Prasanna", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. P. Venkateshwara Rao", affiliation: "HoD, Dept. of CSE, KLH Bowrampet Campus" },
+    { name: "Dr. SK. Khaja Shareef", affiliation: "HoD, Dept. of CS&IT, KLH Bowrampet Campus" },
+    { name: "Dr. I. Sreenath", affiliation: "HoD, Dept. of AI &DS, KLH Bowrampet Campus" },
+    { name: "Mr. P. Srinivas Reddy", affiliation: "HoD, Dept. of CSA, KLH Bowrampet Campus" },
+    { name: "Dr. N. Chaitanya Kumar", affiliation: "Coordinator, Dept. of FED, KLH Bowrampet Campus" },
+  ],
+  financialCommittee: [
+    { name: "Dr. Nimmala Arun", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+  ],
+  publicity: [
+    { name: "Dr. V. Sahiti", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+  ],
+  studentActivityCommittee: [
+    { name: "Dr. Kota Surendra", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+  ],
+  hospitalityCommittee: [
+    { name: "Dr. Tanmoya Nemai Ghosh", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+  ],
+  registration: [
+    { name: "Dr. Praveen Singh Rathore", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Valipi Dinesh Kumar", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+  ],
+  publicationChairs: [
+    { name: "Mr. Dayarnab Baidya", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Aishwarya Patil", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
   ],
   organizing: [
-    { name: "Dr Vuddagiri Ravi Kumar", affiliation: "Associate Professor, KLH Bowrampet Campus" },
-    { name: "Dr Vinnakota Venu Balaji", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
-    { name: "Dr R V Sravya", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
-    { name: "Dr V Sahiti", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
-    { name: "Dr Y Ramesh Babu", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
-    { name: "Dr Bere Praveen Sai", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
-    { name: "Dr V Vaishnavi", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
-    { name: "Dr Rahul LR", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
-    { name: "Dr. Purva Sharma", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
     { name: "Mr. N Lava Prasad", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. R V Sravya", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. V Vaishnavi", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Rahul LR", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Purva Sharma", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Anirban Kanungoe", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Haimabati Das", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Kurakula Anudeep", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
+    { name: "Dr. Pawan Kumar", affiliation: "Assistant Professor, KLH Bowrampet Campus" },
   ],
   internationalAdvisory: [
     { name: "Dr. Sesham Srinu", affiliation: "Senior Lecturer, University of Namibia" },
@@ -167,7 +162,6 @@ export const COMMITTEES = {
   nationalAdvisory: [
     { name: "Prof. S.L. Sabat", affiliation: "Professor, University of Hyderabad" },
     { name: "Prof. S.V.S. Nageswara Rao", affiliation: "Professor, University of Hyderabad" },
-    { name: "Dr. Amit Acharyya", affiliation: "Professor, IIT Hyderabad" },
     { name: "Dr. Anil Kumar Vuppala", affiliation: "Professor, IIIT Hyderabad" },
     { name: "Dr. P. Rangababu", affiliation: "Associate Professor, IIITDM, Kurnool" },
     { name: "Dr. S.L.D Varma", affiliation: "Assistant Professor, University of Hyderabad" },
@@ -181,8 +175,6 @@ export const COMMITTEES = {
     { name: "Dr. Venkateswaran Rajagopalan", affiliation: "Associate Professor, BITS, Hyderabad" },
     { name: "Dr. Prasad Naik Ramavath", affiliation: "Assistant Professor, National Institute of Technology, Rourkela, India" },
   ],
-  publicity: [],
-  registration: [],
 };
 
 export const UNIVERSITY_INFO = {
@@ -199,7 +191,7 @@ export const DEPARTMENT_INFO = {
 };
 
 export const CONFERENCE_INFO = {
-  name: "ROCV-AI 2026 (International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence)",
-  desc: "ROCV-AI 2026 (International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence) aims to serve as a premier global forum for researchers, academicians, and industry professionals. The conference focuses on emerging and integrated intelligent systems that seamlessly combine robotics, electronics, VLSI hardware, embedded systems, communication technologies, and advanced AI algorithms.\n\nKey thrust areas include AI-driven robotics, on-chip intelligence and VLSI architectures, secure and low-power electronic systems, and next-generation communication technologies. ROCV-AI 2026 emphasizes advancements in Artificial Intelligence, Machine Learning, and Deep Learning for intelligent, connected, and real-time robotic and cyber-physical applications.\n\nThe conference also highlights innovations in algorithms for sensing, perception, control, signal processing, communication, networking, and system optimization, with a strong focus on hardware-aware AI, edge intelligence, and communication-efficient robotic systems. Industry-focused sessions and expert keynote talks aim to bridge the gap between theoretical research and real-world deployment. ROCV-AI 2026 promotes collaboration, knowledge exchange, and impactful research in AI-powered robotics, VLSI systems, electronics, and communication technologies.",
+  name: "ROCV-AI 2027 (International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence)",
+  desc: "ROCV-AI 2027 (International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence) aims to serve as a premier global forum for researchers, academicians, and industry professionals. The conference focuses on emerging and integrated intelligent systems that seamlessly combine robotics, electronics, VLSI hardware, embedded systems, communication technologies, and advanced AI algorithms.\n\nKey thrust areas include AI-driven robotics, on-chip intelligence and VLSI architectures, secure and low-power electronic systems, and next-generation communication technologies. ROCV-AI 2027 emphasizes advancements in Artificial Intelligence, Machine Learning, and Deep Learning for intelligent, connected, and real-time robotic and cyber-physical applications.\n\nThe conference also highlights innovations in algorithms for sensing, perception, control, signal processing, communication, networking, and system optimization, with a strong focus on hardware-aware AI, edge intelligence, and communication-efficient robotic systems. Industry-focused sessions and expert keynote talks aim to bridge the gap between theoretical research and real-world deployment. ROCV-AI 2027 promotes collaboration, knowledge exchange, and impactful research in AI-powered robotics, VLSI systems, electronics, and communication technologies.",
   organizer: "Department of Electronics and Communication Engineering, KL University, Bowrampet Campus, Hyderabad",
 };

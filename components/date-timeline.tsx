@@ -1,6 +1,6 @@
 "use client";
 
-import { FiCalendar, FiCheck, FiClock } from "react-icons/fi";
+import { CalendarDays, Check, Clock } from "lucide-react";
 
 interface TimelineEvent {
   date: string;
@@ -15,10 +15,19 @@ interface DateTimelineProps {
 const DateTimeline = ({ events }: DateTimelineProps) => {
   const today = new Date();
 
+  const parseEventDate = (dateStr: string) => {
+    // Handle ranges like "Jan 6-7, 2027" by parsing the end date
+    const rangeMatch = dateStr.match(/^([A-Za-z]+)\s+\d+\s*-\s*(\d+),?\s*(\d{4})$/);
+    if (rangeMatch) {
+      return new Date(`${rangeMatch[1]} ${rangeMatch[2]}, ${rangeMatch[3]}`);
+    }
+    return new Date(dateStr);
+  };
+
   const getStatus = (eventDate: string, index: number) => {
-    const date = new Date(eventDate);
+    const date = parseEventDate(eventDate);
     if (date < today) return 'completed';
-    if (index === 0 || new Date(events[index - 1]?.date) < today) return 'active';
+    if (index === 0 || parseEventDate(events[index - 1]?.date) < today) return 'active';
     return 'upcoming';
   };
 
@@ -43,11 +52,11 @@ const DateTimeline = ({ events }: DateTimelineProps) => {
                     : 'border-conference-border'
                 }`}>
                   {status === 'completed' ? (
-                    <FiCheck className={`w-6 h-6 text-green-600`} />
+                    <Check className={`w-6 h-6 text-green-600`} strokeWidth={1.75} />
                   ) : status === 'active' ? (
-                    <FiClock className={`w-6 h-6 text-conference-accent`} />
+                    <Clock className={`w-6 h-6 text-conference-accent`} strokeWidth={1.75} />
                   ) : (
-                    <FiCalendar className={`w-6 h-6 text-conference-text/60`} />
+                    <CalendarDays className={`w-6 h-6 text-conference-text/60`} strokeWidth={1.6} />
                   )}
                 </div>
 
@@ -73,7 +82,7 @@ const DateTimeline = ({ events }: DateTimelineProps) => {
                         </h3>
                         
                         <div className="flex items-center text-sm">
-                          <FiCalendar className={`w-4 h-4 mr-2 ${
+                          <CalendarDays className={`w-4 h-4 mr-2 ${
                             status === 'completed'
                               ? 'text-green-600'
                               : status === 'active'

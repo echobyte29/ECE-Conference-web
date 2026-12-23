@@ -11,7 +11,17 @@ import {
   KEYNOTE_SPEAKERS,
   CONFERENCE_INFO,
 } from "@/lib/constants";
-import { FiCalendar, FiMapPin, FiMail, FiFileText, FiUsers, FiClock, FiArrowRight } from "react-icons/fi";
+import {
+  CalendarDays,
+  MapPin,
+  Mail,
+  FileText,
+  Users,
+  Clock,
+  ArrowRight,
+  Globe,
+  Cpu,
+} from "lucide-react";
 
 export default function Home() {
   // Showcase a subset of speakers on the homepage
@@ -36,7 +46,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center mb-8">
             <div className="order-2 lg:order-1">
               <p className="text-base md:text-lg text-conference-text/80 leading-[1.8] font-light mb-6 text-justify hyphens-auto">
-                ROCV-AI 2026 (International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence) aims to serve as a premier global forum for researchers, academicians, and industry professionals. The conference focuses on emerging and integrated intelligent systems that seamlessly combine robotics, electronics, VLSI hardware, embedded systems, communication technologies, and advanced AI algorithms.
+                ROCV-AI 2027 (International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence) aims to serve as a premier global forum for researchers, academicians, and industry professionals. The conference focuses on emerging and integrated intelligent systems that seamlessly combine robotics, electronics, VLSI hardware, embedded systems, communication technologies, and advanced AI algorithms.
               </p>
               <p className="text-base md:text-lg text-conference-text/80 leading-[1.8] font-light text-justify hyphens-auto">
                 Key thrust areas include AI-driven robotics, on-chip intelligence and VLSI architectures, secure and low-power electronic systems, and next-generation communication technologies. The conference emphasizes advancements in Artificial Intelligence, Machine Learning, and Deep Learning for intelligent, connected, and real-time robotic and cyber-physical applications.
@@ -55,7 +65,7 @@ export default function Home() {
                   <div className="absolute inset-0 bg-gradient-to-t from-conference-primary/80 via-transparent to-transparent"></div>
                   <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
                     <h3 className="text-xl font-semibold mb-2">KLEF Bowrampet Campus</h3>
-                    <p className="text-white/90 text-sm">Hyderabad, India • May 15-16, 2026</p>
+                    <p className="text-white/90 text-sm">Hyderabad, India • Jan 6-7, 2027</p>
                   </div>
                 </div>
               </div>
@@ -64,23 +74,21 @@ export default function Home() {
 
           {/* Key Highlights */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-16">
-            <div className="relative overflow-hidden flex items-start gap-4 p-6 bg-gradient-to-br from-blue-50 via-white to-purple-50 rounded-xl border border-blue-200 hover:border-blue-400 hover:shadow-xl transition-all group">
-              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-400/20 to-purple-400/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
-              <div className="relative w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg">
-                <FiUsers className="w-6 h-6 text-white" />
+            <div className="flex items-start gap-4 p-6 bg-white rounded-xl border border-conference-border hover:border-conference-primary/30 hover:shadow-md transition-all">
+              <div className="w-11 h-11 bg-conference-primary/5 border border-conference-primary/15 rounded-lg flex items-center justify-center flex-shrink-0">
+                <Globe className="w-5 h-5 text-conference-primary" strokeWidth={1.6} />
               </div>
-              <div className="relative">
+              <div>
                 <h4 className="font-semibold text-conference-primary mb-1">Global Forum</h4>
                 <p className="text-sm text-conference-text/70">Researchers & Industry</p>
               </div>
             </div>
             
-            <div className="relative overflow-hidden flex items-start gap-4 p-6 bg-gradient-to-br from-amber-50 via-white to-orange-50 rounded-xl border border-orange-200 hover:border-orange-400 hover:shadow-xl transition-all group">
-              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-amber-400/20 to-orange-400/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500"></div>
-              <div className="relative w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-600 rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg">
-                <FiFileText className="w-6 h-6 text-white" />
+            <div className="flex items-start gap-4 p-6 bg-white rounded-xl border border-conference-border hover:border-conference-primary/30 hover:shadow-md transition-all">
+              <div className="w-11 h-11 bg-conference-primary/5 border border-conference-primary/15 rounded-lg flex items-center justify-center flex-shrink-0">
+                <Cpu className="w-5 h-5 text-conference-primary" strokeWidth={1.6} />
               </div>
-              <div className="relative">
+              <div>
                 <h4 className="font-semibold text-conference-primary mb-1">Research Focus</h4>
                 <p className="text-sm text-conference-text/70">Robotics, VLSI & AI</p>
               </div>
@@ -88,62 +96,59 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-            <Card className="relative overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 border-0 bg-gradient-to-br from-emerald-50 via-white to-teal-50">
-              <div className="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-emerald-400/20 to-teal-400/20 rounded-full blur-3xl"></div>
-              <CardHeader className="pb-4 relative">
-                <div className="flex items-center space-x-4">
-                  <div className="p-3 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 shadow-lg">
-                    <FiCalendar className="h-6 w-6 text-white" />
+            <Card className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1 border border-conference-border bg-white">
+              <CardHeader className="pb-4">
+                <div className="flex items-center space-x-3">
+                  <div className="p-2.5 rounded-lg bg-conference-primary/5 border border-conference-primary/15">
+                    <CalendarDays className="h-5 w-5 text-conference-primary" strokeWidth={1.6} />
                   </div>
-                  <CardTitle className="text-conference-primary font-medium">Conference Dates</CardTitle>
+                  <CardTitle className="text-conference-primary font-medium text-lg">Conference Dates</CardTitle>
                 </div>
               </CardHeader>
-              <CardContent className="relative">
+              <CardContent>
                 <p className="text-conference-text/80 font-light mb-4">
-                  May 15-16, 2026
+                  Jan 6-7, 2027
                 </p>
-                <Link href="/important-dates" className="text-emerald-600 hover:text-emerald-700 hover:underline font-medium inline-flex items-center">
-                  View Important Dates <FiArrowRight className="ml-1 h-4 w-4" />
+                <Link href="/important-dates" className="text-conference-accent hover:underline font-medium inline-flex items-center text-sm">
+                  View Important Dates <ArrowRight className="ml-1.5 h-4 w-4" strokeWidth={1.75} />
                 </Link>
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 border-0 bg-gradient-to-br from-rose-50 via-white to-pink-50">
-              <div className="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-rose-400/20 to-pink-400/20 rounded-full blur-3xl"></div>
-              <CardHeader className="pb-4 relative">
-                <div className="flex items-center space-x-4">
-                  <div className="p-3 rounded-xl bg-gradient-to-br from-rose-500 to-pink-600 shadow-lg">
-                    <FiMapPin className="h-6 w-6 text-white" />
+            <Card className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1 border border-conference-border bg-white">
+              <CardHeader className="pb-4">
+                <div className="flex items-center space-x-3">
+                  <div className="p-2.5 rounded-lg bg-conference-primary/5 border border-conference-primary/15">
+                    <MapPin className="h-5 w-5 text-conference-primary" strokeWidth={1.6} />
                   </div>
-                  <CardTitle className="text-conference-primary font-medium">Venue</CardTitle>
+                  <CardTitle className="text-conference-primary font-medium text-lg">Venue</CardTitle>
                 </div>
               </CardHeader>
-              <CardContent className="relative">
+              <CardContent>
                 <p className="text-conference-text/80 font-light mb-4">
                   KLEF Bowrampet Campus, Hyderabad
                 </p>
-                <Link href="/venue" className="text-rose-600 hover:text-rose-700 hover:underline font-medium inline-flex items-center">
-                  Venue Details <FiArrowRight className="ml-1 h-4 w-4" />
+                <Link href="/venue" className="text-conference-accent hover:underline font-medium inline-flex items-center text-sm">
+                  Venue Details <ArrowRight className="ml-1.5 h-4 w-4" strokeWidth={1.75} />
                 </Link>
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 border-0 bg-gradient-to-br from-indigo-50 via-white to-blue-50">
-              <div className="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-indigo-400/20 to-blue-400/20 rounded-full blur-3xl"></div>
-              <CardHeader className="pb-4 relative">
-                <div className="flex items-center space-x-4">
-                  <div className="p-3 rounded-xl bg-gradient-to-br from-indigo-500 to-blue-600 shadow-lg">
-                    <FiFileText className="h-6 w-6 text-white" />
+            <Card className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1 border border-conference-border bg-white">
+              <CardHeader className="pb-4">
+                <div className="flex items-center space-x-3">
+                  <div className="p-2.5 rounded-lg bg-conference-primary/5 border border-conference-primary/15">
+                    <FileText className="h-5 w-5 text-conference-primary" strokeWidth={1.6} />
                   </div>
-                  <CardTitle className="text-conference-primary font-medium">Submissions</CardTitle>
+                  <CardTitle className="text-conference-primary font-medium text-lg">Submissions</CardTitle>
                 </div>
               </CardHeader>
-              <CardContent className="relative">
+              <CardContent>
                 <p className="text-conference-text/80 font-light mb-4">
                   Submit your papers on Robotics, Communication, VLSI, and Artificial Intelligence
                 </p>
-                <Link href="/call-for-papers" className="text-indigo-600 hover:text-indigo-700 hover:underline font-medium inline-flex items-center">
-                  View Call for Papers <FiArrowRight className="ml-1 h-4 w-4" />
+                <Link href="/call-for-papers" className="text-conference-accent hover:underline font-medium inline-flex items-center text-sm">
+                  View Call for Papers <ArrowRight className="ml-1.5 h-4 w-4" strokeWidth={1.75} />
                 </Link>
               </CardContent>
             </Card>
@@ -249,25 +254,6 @@ export default function Home() {
             <Card className="overflow-hidden transform hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-0">
               <div className="relative h-48">
                 <img 
-                  src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&auto=format&fit=crop"
-                  alt="Cryptography"
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-red-900/90 via-red-700/50 to-transparent"></div>
-                <div className="absolute bottom-4 left-4 text-white">
-                  <h3 className="text-xl font-bold drop-shadow-lg">Cryptography</h3>
-                </div>
-              </div>
-              <CardContent className="p-6 bg-gradient-to-br from-red-50 to-white">
-                <p className="text-gray-700 text-sm">
-                  Lightweight cryptography, Post-quantum security, and blockchain technologies
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="overflow-hidden transform hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-0">
-              <div className="relative h-48">
-                <img 
                   src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&auto=format&fit=crop"
                   alt="Cyber-Physical Systems"
                   className="w-full h-full object-cover"
@@ -289,7 +275,7 @@ export default function Home() {
             <Link href="/call-for-papers">
               <Button className="bg-conference-accent text-white hover:bg-conference-accent/90 px-8 py-4 text-base font-medium shadow-lg hover:shadow-xl transition-all duration-200 group">
                 Explore All Topics
-                <FiArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Button>
             </Link>
           </div>
@@ -309,7 +295,7 @@ export default function Home() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className="inline-flex items-center px-6 py-3 bg-conference-accent/10 rounded-full border border-conference-accent/20 mb-8">
-              <FiClock className="mr-3 text-conference-accent" />
+              <Clock className="mr-2.5 h-4 w-4 text-conference-accent" strokeWidth={1.75} />
               <span className="text-conference-accent font-medium tracking-wider uppercase text-sm">
                 Important Deadlines
               </span>
@@ -319,7 +305,7 @@ export default function Home() {
             </h2>
             <div className="w-24 h-0.5 mx-auto mb-8 bg-gradient-to-r from-conference-accent to-conference-secondary"></div>
             <p className="text-lg text-conference-text/70 max-w-4xl mx-auto leading-relaxed font-light">
-              Plan your research journey with these critical milestones for <span className="font-medium text-conference-accent">ROCV-AI 2026</span>.
+              Plan your research journey with these critical milestones for <span className="font-medium text-conference-accent">ROCV-AI 2027</span>.
             </p>
           </div>
 
@@ -329,7 +315,7 @@ export default function Home() {
             <Link href="/important-dates">
               <Button className="bg-conference-accent text-white hover:bg-conference-accent/90 px-8 py-4 text-base font-medium shadow-lg hover:shadow-xl transition-all duration-200 group">
                 View All Dates 
-                <FiArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Button>
             </Link>
           </div>
@@ -347,7 +333,7 @@ export default function Home() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className="inline-flex items-center px-6 py-3 bg-conference-accent/10 rounded-full border border-conference-accent/20 mb-8">
-              <FiUsers className="mr-3 text-conference-accent" />
+              <Users className="mr-2.5 h-4 w-4 text-conference-accent" strokeWidth={1.75} />
               <span className="text-conference-accent font-medium tracking-wider uppercase text-sm">
                 Distinguished Speakers
               </span>
@@ -400,7 +386,7 @@ export default function Home() {
 
                     {/* Affiliation */}
                     <div className="flex items-center justify-center gap-2 mb-4 text-conference-text/70">
-                      <FiUsers className="w-4 h-4 text-conference-accent" />
+                      <Users className="w-4 h-4 text-conference-accent" strokeWidth={1.75} />
                       <p className="text-sm font-medium">Details will be updated soon</p>
                     </div>
 
@@ -429,7 +415,7 @@ export default function Home() {
             <Link href="/speakers">
               <Button className="bg-conference-accent text-white hover:bg-conference-accent/90 px-8 py-4 text-base font-medium shadow-lg hover:shadow-xl transition-all duration-200 group">
                 View All Speakers 
-                <FiArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Button>
             </Link>
           </div>
@@ -456,28 +442,26 @@ export default function Home() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 mb-12">
-            <Card className="relative overflow-hidden transform hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-0 bg-gradient-to-br from-cyan-50 via-white to-blue-50">
-              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-cyan-400/20 to-blue-400/20 rounded-full blur-3xl"></div>
-              <CardContent className="p-8 text-center relative">
-                <div className="inline-flex items-center justify-center p-4 rounded-full bg-gradient-to-br from-cyan-500 to-blue-600 shadow-lg mb-4">
-                  <FiMail className="h-8 w-8 text-white" />
+            <Card className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1 border border-conference-border bg-white">
+              <CardContent className="p-8 text-center">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-conference-primary/5 border border-conference-primary/15 mb-4">
+                  <Mail className="h-5 w-5 text-conference-primary" strokeWidth={1.6} />
                 </div>
-                <h3 className="font-semibold text-xl mb-2">Email</h3>
-                <p className="text-gray-600">will be announced soon</p>
+                <h3 className="font-semibold text-xl mb-2 text-conference-primary">Email</h3>
+                <p className="text-gray-600">dr.kirankumar@klh.edu.in</p>
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden transform hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-0 bg-gradient-to-br from-violet-50 via-white to-purple-50">
-              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-violet-400/20 to-purple-400/20 rounded-full blur-3xl"></div>
-              <CardContent className="p-8 text-center relative">
-                <div className="inline-flex items-center justify-center p-4 rounded-full bg-gradient-to-br from-violet-500 to-purple-600 shadow-lg mb-4">
-                  <FiMapPin className="h-8 w-8 text-white" />
+            <Card className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1 border border-conference-border bg-white">
+              <CardContent className="p-8 text-center">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-conference-primary/5 border border-conference-primary/15 mb-4">
+                  <MapPin className="h-5 w-5 text-conference-primary" strokeWidth={1.6} />
                 </div>
-                <h3 className="font-semibold text-xl mb-2">Address</h3>
+                <h3 className="font-semibold text-xl mb-2 text-conference-primary">Address</h3>
                 <p className="text-gray-600">
                   Department of ECE,
                   <br />
-                  KL University, Bachupally,
+                  KLEF Bowrampet Campus,
                   <br />
                   Hyderabad
                 </p>

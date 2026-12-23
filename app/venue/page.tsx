@@ -1,12 +1,12 @@
 import React from "react";
 import { Separator } from "@/components/ui/separator";
 import { Card, CardContent } from "@/components/ui/card";
-import { FiMapPin, FiInfo, FiNavigation2 } from "react-icons/fi";
+import { MapPin, Info, Navigation } from "lucide-react";
 import { CONFERENCE_VENUE } from "@/lib/constants";
 
 export const metadata = {
-  title: "Venue | ICNVCT 2025",
-  description: "Venue information for ROCV-AI 2026 at KLEF Bowrampet Campus, Hyderabad",
+  title: "Venue | ROCV-AI 2027",
+  description: "Venue information for ROCV-AI 2027 at KLEF Bowrampet Campus, Hyderabad",
 };
 
 export default function VenuePage() {
@@ -21,7 +21,7 @@ export default function VenuePage() {
           <Card className="overflow-hidden">
             <div className="bg-conference-primary text-white p-6">
               <div className="flex items-center">
-                <FiMapPin className="h-6 w-6 mr-3" />
+                <MapPin className="h-5 w-5 mr-3" strokeWidth={1.6} />
                 <h2 className="text-2xl font-semibold">Main Conference Venue</h2>
               </div>
             </div>
@@ -39,7 +39,7 @@ export default function VenuePage() {
 
               <div className="bg-gray-100 p-4 rounded-md mb-6">
                 <h4 className="font-medium mb-2 flex items-center">
-                  <FiInfo className="mr-2 text-conference-primary" />
+                  <Info className="mr-2 h-4 w-4 text-conference-primary" strokeWidth={1.6} />
                   Address
                 </h4>
                 <p className="text-gray-700">
@@ -63,10 +63,22 @@ export default function VenuePage() {
                 </div>
               </div>
 
+              {/* Google Maps Embed */}
+              <div className="w-full rounded-lg overflow-hidden border border-gray-200 mb-6">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d48118.25136363234!2d78.34546529746322!3d17.504283650950825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8f21c7b459b5%3A0xc307c84e835d6187!2sKLH%20University%2C%20Bowrampet!5e1!3m2!1sen!2sin!4v1797996942451!5m2!1sen!2sin"
+                  className="w-full h-[400px] md:h-[450px] border-0"
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  title="KLH University, Bowrampet Location Map"
+                ></iframe>
+              </div>
+
               <div className="flex flex-col sm:flex-row justify-between gap-4">
                 <div className="flex-1">
                   <h4 className="font-medium mb-2 flex items-center">
-                    <FiNavigation2 className="mr-2 text-conference-primary" />
+                    <Navigation className="mr-2 h-4 w-4 text-conference-primary" strokeWidth={1.6} />
                     How to Reach
                   </h4>
                   <ul className="space-y-2 text-gray-700">
@@ -113,47 +125,9 @@ export default function VenuePage() {
                     It is also known as the "City of Pearls" due to its historical association with the pearl trade.
                   </p>
                   <p className="text-gray-700">
-                    Hyderabad has pleasant weather in May, with average temperatures ranging from 25°C to 35°C.
+                    Hyderabad has pleasant winter weather in January, with average temperatures ranging from 15°C to 28°C.
                     The conference is scheduled during a comfortable time to visit the city and participate in 
                     academic activities.
-                  </p>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </section>
-
-        {/* Local Visit */}
-        <section className="mb-12">
-          <h2 className="section-subtitle mb-6">Local Visit</h2>
-          <Card>
-            <CardContent className="p-0">
-              <div className="grid md:grid-cols-2 gap-0">
-                <div className="relative h-64 md:h-auto">
-                  <img 
-                    src="https://images.unsplash.com/photo-1598970434795-0c54fe7c0648?w=800&auto=format&fit=crop"
-                    alt="Hyderabad Tourist Attractions"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="p-6">
-                  <div className="mb-4">
-                    <span className="inline-block bg-conference-primary text-white px-4 py-2 rounded-full text-sm font-medium mb-4">
-                      May 17, 2026 - Day 3
-                    </span>
-                  </div>
-                  <h3 className="text-xl font-semibold mb-4 text-conference-secondary">
-                    Explore Hyderabad
-                  </h3>
-                  <p className="text-gray-700 mb-4">
-                    On the third day of the conference (May 17, 2026), participants will be taken on a local visit 
-                    to selected places in Hyderabad. This is a great opportunity to experience the rich cultural 
-                    heritage and modern attractions of the "City of Pearls."
-                  </p>
-                  <p className="text-gray-700">
-                    The visit will include iconic landmarks and tourist attractions, allowing participants to 
-                    explore Hyderabad's unique blend of tradition and modernity. More details about the itinerary 
-                    will be shared closer to the conference dates.
                   </p>
                 </div>
               </div>

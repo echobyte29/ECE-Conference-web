@@ -7,9 +7,9 @@ import Footer from "@/components/footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "ROCV-AI 2026 - Robotics, Communication, VLSI, and Artificial Intelligence",
+  title: "ROCV-AI 2027 - Robotics, Communication, VLSI, and Artificial Intelligence",
   description:
-    "International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence (ROCV-AI 2026) - May 15-16, 2026 at KLEF Bowrampet Campus, Hyderabad",
+    "International Conference on Emerging Trends in Robotics, Communication, VLSI, and Artificial Intelligence (ROCV-AI 2027) - Jan 6-7, 2027 at KLEF Bowrampet Campus, Hyderabad",
 };
 
 export default function RootLayout({

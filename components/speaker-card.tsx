@@ -2,7 +2,7 @@ import React from "react";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
-import { FiUser, FiAward } from "react-icons/fi";
+import { User, Award } from "lucide-react";
 
 interface SpeakerCardProps {
   name: string;
@@ -50,7 +50,7 @@ const SpeakerCard = ({
             {badgeText && (
               <div className="absolute -top-2 -right-2">
                 <Badge className="bg-conference-primary text-white px-3 py-1 text-xs font-medium shadow-md">
-                  <FiAward className="w-3 h-3 mr-1" />
+                  <Award className="w-3 h-3 mr-1" strokeWidth={1.75} />
                   {badgeText}
                 </Badge>
               </div>
@@ -67,7 +67,7 @@ const SpeakerCard = ({
         
         {/* Affiliation */}
         <div className="flex items-center justify-center mb-4">
-          <FiUser className="w-4 h-4 text-conference-secondary mr-2 flex-shrink-0" />
+          <User className="w-4 h-4 text-conference-secondary mr-2 flex-shrink-0" strokeWidth={1.6} />
           <p className="text-sm text-conference-text/70 font-light leading-relaxed">
             {affiliation}
           </p>

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { FiMenu, FiX } from "react-icons/fi";
+import { Menu, X } from "lucide-react";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -30,7 +30,6 @@ const Navbar = () => {
     { title: "Committee", href: "/committee" },
     { title: "Venue", href: "/venue" },
     { title: "Registration", href: "/registration" },
-    { title: "Sponsorship", href: "/sponsorship" },
   ];
 
   return (
@@ -66,7 +65,7 @@ const Navbar = () => {
                   <div className="relative">
                     <div className="absolute -inset-1 bg-gradient-to-r from-conference-accent to-conference-secondary rounded-lg opacity-0 group-hover:opacity-20 blur transition duration-300"></div>
                     <span className="relative font-light text-lg md:text-xl text-conference-primary tracking-tight">
-                      ROCV-AI <span className="font-bold bg-gradient-to-r from-conference-accent to-conference-secondary bg-clip-text text-transparent">2026</span>
+                      ROCV-AI <span className="font-bold bg-gradient-to-r from-conference-accent to-conference-secondary bg-clip-text text-transparent">2027</span>
                     </span>
                   </div>
                 </Link>
@@ -95,7 +94,7 @@ const Navbar = () => {
                   onClick={toggleMenu}
                   className="inline-flex items-center justify-center p-2 rounded-xl text-conference-text/80 hover:text-conference-accent hover:bg-gradient-to-r hover:from-conference-accent/10 hover:to-conference-secondary/10 focus:outline-none transition-all duration-300"
                 >
-                  {isOpen ? <FiX className="h-5 w-5" /> : <FiMenu className="h-5 w-5" />}
+                  {isOpen ? <X className="h-5 w-5" strokeWidth={1.75} /> : <Menu className="h-5 w-5" strokeWidth={1.75} />}
                 </Button>
               </div>
             </div>

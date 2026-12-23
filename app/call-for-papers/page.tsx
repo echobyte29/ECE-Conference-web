@@ -4,11 +4,11 @@ import TrackAccordion from "@/components/track-accordion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { TRACKS } from "@/lib/constants";
-import { FiFileText, FiCheck } from "react-icons/fi";
+import { FileText, Check } from "lucide-react";
 
 export const metadata = {
-  title: "Call for Papers | ROCV-AI 2026",
-  description: "Submit your research papers for ROCV-AI 2026 - Topics and submission guidelines",
+  title: "Call for Papers | ROCV-AI 2027",
+  description: "Submit your research papers for ROCV-AI 2027 - Topics and submission guidelines",
 };
 
 export default function CallForPapersPage() {
@@ -29,7 +29,7 @@ export default function CallForPapersPage() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent"></div>
             <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
               <h2 className="text-2xl font-bold mb-2 flex items-center">
-                <FiFileText className="h-6 w-6 mr-3" />
+                <FileText className="h-6 w-6 mr-3" strokeWidth={1.6} />
                 Submit Your Research
               </h2>
               <p className="text-white/90">Join us in advancing the frontiers of technology and innovation</p>
@@ -40,10 +40,10 @@ export default function CallForPapersPage() {
               Authors are invited to submit original and unpublished research papers with an innovative idea on
               topics within the broad areas of Robotics, Communication, VLSI, and Artificial Intelligence, 
               including (but not limited to): Artificial Intelligence & Machine Learning, 
-              Internet of Things, FPGA Design, Cryptography, Hardware Security, and Secure Communication.
+              Robotics & Internet of Things, VLSI Design / FPGA Prototype Design, and Secure Communication.
             </p>
             <p className="text-gray-700">
-              ROCV-AI 2026 aims to serve as a premier global forum for researchers, academicians, and 
+              ROCV-AI 2027 aims to serve as a premier global forum for researchers, academicians, and 
               industry professionals. The conference focuses on emerging and integrated intelligent systems 
               that seamlessly combine robotics, electronics, VLSI hardware, embedded systems, communication technologies, and advanced AI algorithms. 
               The conference emphasizes advancements in AI, ML, and Deep Learning for intelligent, connected, 
@@ -73,32 +73,24 @@ export default function CallForPapersPage() {
           <CardContent className="p-6">
             <ul className="space-y-4">
               <li className="flex items-start">
-                <FiCheck className="mt-1 mr-2 text-conference-primary" />
-                <span>Authors must submit the full length paper in the prescribed Conference Template.</span>
+                <Check className="mt-1 mr-2.5 h-4 w-4 shrink-0 text-conference-primary" strokeWidth={1.75} />
+                <span>Authors must submit the abstract in the prescribed Conference Template.</span>
               </li>
               <li className="flex items-start">
-                <FiCheck className="mt-1 mr-2 text-conference-primary" />
+                <Check className="mt-1 mr-2.5 h-4 w-4 shrink-0 text-conference-primary" strokeWidth={1.75} />
                 <span>Only registered delegates can attend the conference.</span>
               </li>
               <li className="flex items-start">
-                <FiCheck className="mt-1 mr-2 text-conference-primary" />
+                <Check className="mt-1 mr-2.5 h-4 w-4 shrink-0 text-conference-primary" strokeWidth={1.75} />
                 <span>At least one author must register and present the paper to include it in the proceedings.</span>
               </li>
               <li className="flex items-start">
-                <FiCheck className="mt-1 mr-2 text-conference-primary" />
+                <Check className="mt-1 mr-2.5 h-4 w-4 shrink-0 text-conference-primary" strokeWidth={1.75} />
                 <span>Multiple authors of the same paper must register separately.</span>
               </li>
               <li className="flex items-start">
-                <FiCheck className="mt-1 mr-2 text-conference-primary" />
+                <Check className="mt-1 mr-2.5 h-4 w-4 shrink-0 text-conference-primary" strokeWidth={1.75} />
                 <span>UG/PG/Research scholars must attach a letter from HOD/Dean/Principal/Research Guide verifying full-time status.</span>
-              </li>
-              <li className="flex items-start">
-                <FiCheck className="mt-1 mr-2 text-conference-primary" />
-                <span>Registered candidates cannot claim a refund for absence.</span>
-              </li>
-              <li className="flex items-start">
-                <FiCheck className="mt-1 mr-2 text-conference-primary" />
-                <span>All selected, registered, and presented papers will be considered for publication in Scopus indexed journal.</span>
               </li>
             </ul>
           </CardContent>
@@ -153,23 +145,11 @@ export default function CallForPapersPage() {
             <ul className="space-y-2">
               <li className="flex justify-between items-center border-b pb-2">
                 <span className="font-medium">Last Date for Paper Submission</span>
-                <span className="text-conference-primary">March 25, 2026</span>
-              </li>
-              <li className="flex justify-between items-center border-b pb-2 pt-2">
-                <span className="font-medium">Notification of Acceptance</span>
-                <span className="text-conference-primary">April 25, 2026</span>
-              </li>
-              <li className="flex justify-between items-center border-b pb-2 pt-2">
-                <span className="font-medium">Submission of Camera-Ready Paper</span>
-                <span className="text-conference-primary">May 01, 2026</span>
-              </li>
-              <li className="flex justify-between items-center border-b pb-2 pt-2">
-                <span className="font-medium">Conference Registration</span>
-                <span className="text-conference-primary">May 01, 2026</span>
+                <span className="text-conference-primary">Jan 3, 2027</span>
               </li>
               <li className="flex justify-between items-center pb-2 pt-2">
                 <span className="font-medium">Conference Dates</span>
-                <span className="text-conference-primary">May 15-16, 2026</span>
+                <span className="text-conference-primary">Jan 6-7, 2027</span>
               </li>
             </ul>
           </CardContent>

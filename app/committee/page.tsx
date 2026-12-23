@@ -4,8 +4,8 @@ import CommitteeSection from "@/components/committee-section";
 import { COMMITTEES } from "@/lib/constants";
 
 export const metadata = {
-  title: "Committee | ROCV-AI 2026",
-  description: "Organizing committee and advisory board of ROCV-AI 2026",
+  title: "Committee | ROCV-AI 2027",
+  description: "Organizing committee and advisory board of ROCV-AI 2027",
 };
 
 export default function CommitteePage() {
@@ -58,9 +58,45 @@ export default function CommitteePage() {
         />
 
         <CommitteeSection
+          title="Financial Committee"
+          members={COMMITTEES.financialCommittee}
+          delay={0.62}
+        />
+
+        <CommitteeSection
+          title="Publicity Committee"
+          members={COMMITTEES.publicity}
+          delay={0.64}
+        />
+
+        <CommitteeSection
+          title="Student Activity Committee"
+          members={COMMITTEES.studentActivityCommittee}
+          delay={0.66}
+        />
+
+        <CommitteeSection
+          title="Hospitality Committee"
+          members={COMMITTEES.hospitalityCommittee}
+          delay={0.68}
+        />
+
+        <CommitteeSection
+          title="Registration Committee"
+          members={COMMITTEES.registration}
+          delay={0.7}
+        />
+
+        <CommitteeSection
+          title="Publication Chairs"
+          members={COMMITTEES.publicationChairs}
+          delay={0.72}
+        />
+
+        <CommitteeSection
           title="Organizing Committee"
           members={COMMITTEES.organizing}
-          delay={0.7}
+          delay={0.74}
         />
 
         <CommitteeSection

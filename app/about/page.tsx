@@ -6,11 +6,11 @@ import {
   DEPARTMENT_INFO,
   CONFERENCE_INFO,
 } from "@/lib/constants";
-import { FiMap, FiUsers, FiCalendar } from "react-icons/fi";
+import { Building2, Users, CalendarDays } from "lucide-react";
 
 export const metadata = {
-  title: "About | ROCV-AI 2026",
-  description: "About the University, ECE Department and ROCV-AI 2026 Conference",
+  title: "About | ROCV-AI 2027",
+  description: "About the University, ECE Department and ROCV-AI 2027 Conference",
 };
 
 export default function AboutPage() {
@@ -22,8 +22,8 @@ export default function AboutPage() {
       {/* University Section */}
       <section className="mb-16">
         <div className="flex items-center mb-6">
-          <div className="p-2 mr-3 rounded-full bg-conference-primary/10">
-            <FiMap className="h-6 w-6 text-conference-primary" />
+          <div className="p-2.5 mr-3 rounded-lg bg-conference-primary/5 border border-conference-primary/15">
+            <Building2 className="h-5 w-5 text-conference-primary" strokeWidth={1.6} />
           </div>
           <h2 className="section-subtitle">About University</h2>
         </div>
@@ -56,8 +56,8 @@ export default function AboutPage() {
       {/* Department Section */}
       <section className="mb-16">
         <div className="flex items-center mb-6">
-          <div className="p-2 mr-3 rounded-full bg-conference-primary/10">
-            <FiUsers className="h-6 w-6 text-conference-primary" />
+          <div className="p-2.5 mr-3 rounded-lg bg-conference-primary/5 border border-conference-primary/15">
+            <Users className="h-5 w-5 text-conference-primary" strokeWidth={1.6} />
           </div>
           <h2 className="section-subtitle">About ECE Department</h2>
         </div>
@@ -93,10 +93,10 @@ export default function AboutPage() {
       {/* Conference Section */}
       <section className="mb-16">
         <div className="flex items-center mb-6">
-          <div className="p-2 mr-3 rounded-full bg-conference-primary/10">
-            <FiCalendar className="h-6 w-6 text-conference-primary" />
+          <div className="p-2.5 mr-3 rounded-lg bg-conference-primary/5 border border-conference-primary/15">
+            <CalendarDays className="h-5 w-5 text-conference-primary" strokeWidth={1.6} />
           </div>
-          <h2 className="section-subtitle">About ROCV-AI 2026</h2>
+          <h2 className="section-subtitle">About ROCV-AI 2027</h2>
         </div>
         <Card>
           <CardContent className="p-0">

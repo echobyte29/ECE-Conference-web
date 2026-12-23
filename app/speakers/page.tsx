@@ -4,7 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import SpeakerCard from "@/components/speaker-card";
 import { KEYNOTE_SPEAKERS } from "@/lib/constants";
-import { FiMic, FiUsers, FiGlobe, FiCalendar, FiMapPin, FiFileText, FiArrowRight } from "react-icons/fi";
+import { Mic, Users, Globe, CalendarDays, MapPin, FileText, ArrowRight } from "lucide-react";
 
 export default function SpeakersPage() {
   return (
@@ -19,7 +19,7 @@ export default function SpeakersPage() {
             className="text-center mb-16"
           >
             <div className="inline-flex items-center px-6 py-3 bg-conference-accent/10 rounded-full border border-conference-accent/20 mb-8">
-              <FiMic className="mr-3 text-conference-accent" />
+              <Mic className="mr-2.5 h-4 w-4 text-conference-accent" strokeWidth={1.6} />
               <span className="text-conference-accent font-medium tracking-wider uppercase text-sm">
                 Distinguished Experts
               </span>
@@ -34,7 +34,7 @@ export default function SpeakersPage() {
             <p className="text-lg text-conference-text/70 max-w-4xl mx-auto leading-relaxed font-light">
               Distinguished experts from academia and industry who will be sharing their
               <span className="text-conference-accent font-medium"> insights and latest research findings </span>
-              at ROCV-AI 2026.
+              at ROCV-AI 2027.
             </p>
           </motion.div>
           
@@ -47,7 +47,7 @@ export default function SpeakersPage() {
           >
             <div className="text-center p-6 bg-white/50 backdrop-blur-sm rounded-xl border border-conference-border">
               <div className="inline-flex items-center justify-center w-12 h-12 bg-conference-accent/10 rounded-full mb-4">
-                <FiUsers className="w-6 h-6 text-conference-accent" />
+                <Users className="w-5 h-5 text-conference-primary" strokeWidth={1.6} />
               </div>
               <h3 className="text-2xl font-semibold text-conference-primary mb-2">{KEYNOTE_SPEAKERS.length}</h3>
               <p className="text-conference-text/70 font-light">Expert Speakers</p>
@@ -55,7 +55,7 @@ export default function SpeakersPage() {
             
             <div className="text-center p-6 bg-white/50 backdrop-blur-sm rounded-xl border border-conference-border">
               <div className="inline-flex items-center justify-center w-12 h-12 bg-conference-accent/10 rounded-full mb-4">
-                <FiGlobe className="w-6 h-6 text-conference-accent" />
+                <Globe className="w-5 h-5 text-conference-primary" strokeWidth={1.6} />
               </div>
               <h3 className="text-2xl font-semibold text-conference-primary mb-2">Global</h3>
               <p className="text-conference-text/70 font-light">Expertise</p>
@@ -63,7 +63,7 @@ export default function SpeakersPage() {
             
             <div className="text-center p-6 bg-white/50 backdrop-blur-sm rounded-xl border border-conference-border">
               <div className="inline-flex items-center justify-center w-12 h-12 bg-conference-accent/10 rounded-full mb-4">
-                <FiMic className="w-6 h-6 text-conference-accent" />
+                <Mic className="w-5 h-5 text-conference-primary" strokeWidth={1.6} />
               </div>
               <h3 className="text-2xl font-semibold text-conference-primary mb-2">2 Days</h3>
               <p className="text-conference-text/70 font-light">Of Insights</p>
@@ -122,7 +122,7 @@ export default function SpeakersPage() {
               Connect with distinguished researchers, industry leaders, and academic pioneers 
               in the rapidly evolving field of cyber-physical systems and communication technologies.
               <br /><br />
-              <span className="font-medium text-white/90">ICEI-CPSCT 2026</span> offers unparalleled opportunities for 
+              <span className="font-medium text-white/90">ROCV-AI 2027</span> offers unparalleled opportunities for 
               knowledge exchange, collaborative research, and professional advancement.
             </p>
           </div>
@@ -132,7 +132,7 @@ export default function SpeakersPage() {
             <div className="bg-white/10 backdrop-blur-sm rounded-2xl border border-white/20 p-8 hover:bg-white/15 transition-all duration-300">
               <div className="flex items-center mb-6">
                 <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mr-4">
-                  <FiUsers className="w-6 h-6 text-white" />
+                  <Users className="w-5 h-5 text-white" strokeWidth={1.6} />
                 </div>
                 <h3 className="text-xl font-semibold text-white">Conference Participation</h3>
               </div>
@@ -145,7 +145,7 @@ export default function SpeakersPage() {
                 className="inline-flex items-center px-6 py-3 bg-white text-conference-primary font-semibold rounded-xl hover:bg-white/90 transition-all duration-200 shadow-lg"
               >
                 Register for Conference
-                <FiArrowRight className="ml-2 w-4 h-4" />
+                <ArrowRight className="ml-2 w-4 h-4" strokeWidth={1.75} />
               </a>
             </div>
 
@@ -153,7 +153,7 @@ export default function SpeakersPage() {
             <div className="bg-white/10 backdrop-blur-sm rounded-2xl border border-white/20 p-8 hover:bg-white/15 transition-all duration-300">
               <div className="flex items-center mb-6">
                 <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mr-4">
-                  <FiFileText className="w-6 h-6 text-white" />
+                  <FileText className="w-5 h-5 text-white" strokeWidth={1.6} />
                 </div>
                 <h3 className="text-xl font-semibold text-white">Research Contribution</h3>
               </div>
@@ -166,7 +166,7 @@ export default function SpeakersPage() {
                 className="inline-flex items-center px-6 py-3 border border-white/30 text-white font-semibold rounded-xl hover:bg-white/10 transition-all duration-200"
               >
                 Submit Research Paper
-                <FiArrowRight className="ml-2 w-4 h-4" />
+                <ArrowRight className="ml-2 w-4 h-4" strokeWidth={1.75} />
               </a>
             </div>
           </div>
@@ -175,19 +175,19 @@ export default function SpeakersPage() {
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl border border-white/20 p-8 text-center">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div>
-                <FiCalendar className="w-8 h-8 text-white/90 mx-auto mb-3" />
+                <CalendarDays className="w-7 h-7 text-white/90 mx-auto mb-3" strokeWidth={1.5} />
                 <h4 className="text-white font-semibold mb-2">Conference Dates</h4>
-                <p className="text-white/70">May 15-16, 2026</p>
+                <p className="text-white/70">Jan 6-7, 2027</p>
               </div>
               <div>
-                <FiMapPin className="w-8 h-8 text-white/90 mx-auto mb-3" />
+                <MapPin className="w-7 h-7 text-white/90 mx-auto mb-3" strokeWidth={1.5} />
                 <h4 className="text-white font-semibold mb-2">Venue</h4>
                 <p className="text-white/70">KLEF Bowrampet Campus<br />Hyderabad, India</p>
               </div>
               <div>
-                <FiGlobe className="w-8 h-8 text-white/90 mx-auto mb-3" />
+                <Globe className="w-7 h-7 text-white/90 mx-auto mb-3" strokeWidth={1.5} />
                 <h4 className="text-white font-semibold mb-2">Focus Areas</h4>
-                <p className="text-white/70">AI, IoT, FPGA Design<br />Cryptography & Security</p>
+                <p className="text-white/70">AI, Robotics, IoT<br />VLSI / FPGA &amp; Secure Comm.</p>
               </div>
             </div>
           </div>
